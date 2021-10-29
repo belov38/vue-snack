@@ -101,10 +101,10 @@ import Vue from 'vue'
 import VueSnackbar from 'vue-snack' 
 
 Vue.use(VueSnackbar, {
-  methods: {
+  methods: [{
     name: 'myMethod',
     color: 'hotpink'
-  }
+  }]
 })
 ```
 
